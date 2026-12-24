@@ -1,13 +1,13 @@
 {
-  "name": "flex-prime",
+  "name": "marksflow",
   "version": "2.6.0",
   "description": "Browser extension that supercharges the FAST-NUCES FlexStudent portal.",
   "private": true,
   "license": "MIT",
-  "author": "Abdul Rauf",
+  "author": "Abdul Mateen Baig",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rauf17/flex-prime.git"
+    "url": "https://github.com/mateen-arch/MarksFlow-extension.git"
   },
   "scripts": {
     "check": "node scripts/check-syntax.js",

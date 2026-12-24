@@ -2,7 +2,7 @@
 if (typeof importScripts === 'function') importScripts('snapshot.js', 'injected.js');
 
 const FLEX = 'https://flexstudent.nu.edu.pk';
-const REPO_MANIFEST_URL = 'https://raw.githubusercontent.com/rauf17/flex-prime/main/manifest.json';
+const REPO_MANIFEST_URL = 'https://raw.githubusercontent.com/mateen-arch/MarksFlow-extension/main/manifest.json';
 
 // ── ALARMS ───────────────────────────────────────────────────────────────────
 // Background checks (marks, attendance, fees) and the update check both run every 12 hours.

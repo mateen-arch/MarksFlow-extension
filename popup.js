@@ -364,7 +364,7 @@ themeRadios.forEach(radio => {
         chrome.scripting.executeScript({
           target: { tabId: tab.id },
           func: (t) => {
-            if (typeof applyFlexPrimeTheme === 'function') applyFlexPrimeTheme(t);
+            if (typeof applyMarksFlowTheme === 'function') applyMarksFlowTheme(t);
           },
           args: [theme]
         });

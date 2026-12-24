@@ -1,4 +1,4 @@
-// Builds dist/FlexPrime-<version>.zip containing only the files the extension needs (no dependencies).
+// Builds dist/MarksFlow-<version>.zip containing only the files the extension needs (no dependencies).
 const fs = require('node:fs');
 const path = require('node:path');
 const zlib = require('node:zlib');
@@ -68,7 +68,7 @@ function main() {
 
   const outDir = path.join(root, 'dist');
   fs.mkdirSync(outDir, { recursive: true });
-  const out = path.join(outDir, `FlexPrime-${manifest.version}.zip`);
+  const out = path.join(outDir, `MarksFlow-${manifest.version}.zip`);
   fs.writeFileSync(out, buildZip(entries));
   console.log(`Built ${path.relative(root, out)} (${entries.length} files, ${fs.statSync(out).size} bytes)`);
 }

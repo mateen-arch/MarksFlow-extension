@@ -80,13 +80,13 @@ test('feeReminders: overdue challans share one bucket so they notify once', () =
 
 test('notification text: marks', () => {
   const m = F.marksAlertMessage([{ title: 'CS3001', secs: ['Quiz', 'Sessional-I'] }, { title: 'MT2002', secs: ['Assignment'] }]);
-  assert.equal(m.title, 'Flex Prime: new marks added');
+  assert.equal(m.title, 'MarksFlow: new marks added');
   assert.equal(m.message, 'CS3001: Quiz, Sessional-I\nMT2002: Assignment');
 });
 
 test('notification text: attendance', () => {
   const m = F.attendanceAlertMessage([{ title: 'CS3005', pct: 78.571 }]);
-  assert.equal(m.title, 'Flex Prime: attendance below 80%');
+  assert.equal(m.title, 'MarksFlow: attendance below 80%');
   assert.equal(m.message, 'CS3005: 78.57%');
 });
 

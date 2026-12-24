@@ -181,18 +181,18 @@
   const clip = (text) => text.slice(0, 300); // Chrome truncates long notification bodies
 
   function marksAlertMessage(changed) { // changed: [{ title, secs }]
-    return { title: 'Flex Prime: new marks added', message: clip(changed.map(c => `${c.title}: ${c.secs.join(', ')}`).join('\n')) };
+    return { title: 'MarksFlow: new marks added', message: clip(changed.map(c => `${c.title}: ${c.secs.join(', ')}`).join('\n')) };
   }
 
   function attendanceAlertMessage(fresh) { // fresh: [{ title, pct }]
-    return { title: 'Flex Prime: attendance below 80%', message: clip(fresh.map(c => `${c.title}: ${c.pct.toFixed(2)}%`).join('\n')) };
+    return { title: 'MarksFlow: attendance below 80%', message: clip(fresh.map(c => `${c.title}: ${c.pct.toFixed(2)}%`).join('\n')) };
   }
 
   function feeAlertMessage(fresh) { // fresh: [{ amount, due, daysLeft }]
     const line = (d) => d.daysLeft < 0 ? `${d.amount} was due on ${d.due} (overdue)`
       : d.daysLeft === 0 ? `${d.amount} is due TODAY (${d.due})`
       : `${d.amount} is due in ${d.daysLeft} day${d.daysLeft > 1 ? 's' : ''} (${d.due})`;
-    return { title: 'Flex Prime: fee challan reminder', message: clip(fresh.map(line).join('\n')) };
+    return { title: 'MarksFlow: fee challan reminder', message: clip(fresh.map(line).join('\n')) };
   }
 
   // ── CGPA planner maths ─────────────────────────────────────────────────────

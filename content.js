@@ -1,4 +1,4 @@
-// content.js — Flex Prime: theme engine, attendance badge, marks change highlighter and older-semesters dropdown.
+// content.js — MarksFlow: theme engine, attendance badge, marks change highlighter and older-semesters dropdown.
 // Runs on every FlexStudent page (see manifest.json). Shared helpers live in snapshot.js.
 
 (function () {
@@ -32,7 +32,7 @@
   }
 
   // Called by the popup when you pick a theme: accepts 'dark', 'light' or 'nord'
-  window.applyFlexPrimeTheme = (theme) => {
+  window.applyMarksFlowTheme = (theme) => {
     applyFlexTheme(theme);
   };
 
@@ -145,7 +145,7 @@
       shadow: '0 2px 16px rgba(0,0,0,0.08)', navLink: 'rgba(255,255,255,0.75)', navActive: '#ffffff',
     };
 
-    // Colours for Flex Prime's own UI (highlighter, attendance badge): readable on every theme
+    // Colours for MarksFlow's own UI (highlighter, attendance badge): readable on every theme
     const jf = theme === 'nord'
       ? { hl: '#88c0d0', onHl: '#1f2530', bad: '#f0a0a5', good: '#a3be8c', warn: '#ebcb8b', link: '#a9d3e1', onAccent: '#1f2530' }
       : isDark
@@ -622,7 +622,7 @@
       /* ── Footer text was too faint on light backgrounds ── */
       .m-footer, .m-footer__copyright, .m-footer .m-footer__copyright { color: ${c.textMuted} !important; }
 
-      /* ── Flex Prime cards (CGPA planner) follow the theme text colour ── */
+      /* ── MarksFlow cards (CGPA planner) follow the theme text colour ── */
       .jf-card { color: ${c.text} !important; }
       .jf-card input { color: inherit !important; }
 
@@ -796,10 +796,10 @@
       if (!document.getElementById('jf-status-badge')) {
         const badge = document.createElement('div');
         badge.id = 'jf-status-badge';
-        badge.textContent = 'Flex Prime';
+        badge.textContent = 'MarksFlow';
         document.body.appendChild(badge);
       } else {
-        document.getElementById('jf-status-badge').textContent = 'Flex Prime';
+        document.getElementById('jf-status-badge').textContent = 'MarksFlow';
       }
     };
     if (document.body) { _injectBadge(); } else { document.addEventListener('DOMContentLoaded', _injectBadge); }

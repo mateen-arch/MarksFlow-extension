@@ -1,9 +1,9 @@
-# ✨ Flex Prime: Supercharge Your FAST University LMS Experience ✨
+# ✨ MarksFlow: Supercharge Your FAST University LMS Experience ✨
 
-Flex Prime is a browser extension built to make the FAST University FlexStudent portal actually pleasant to use. It fixes broken features, adds missing ones, warns you before things go wrong, and gives the whole interface a modern coat of paint, all without touching your login session.
+MarksFlow is a browser extension built to make the FAST University FlexStudent portal actually pleasant to use. It fixes broken features, adds missing ones, warns you before things go wrong, and gives the whole interface a modern coat of paint, all without touching your login session.
 
 <p align="center">
-  <img src="screenshots/popup.png" alt="Flex Prime popup: every tool, alert switch, theme and feedback option in one menu" width="340" />
+  <img src="screenshots/popup.png" alt="MarksFlow popup: every tool, alert switch, theme and feedback option in one menu" width="340" />
 </p>
 
 > **Latest: version 2.6** (MIT licensed). Recent versions added a single-menu popup, older-semester marks, an all-semesters summary page, background alerts for marks, attendance and fees, a CGPA target planner, an update notifier and a "what's new" note after updates. See the [features](#-features) below.
@@ -13,7 +13,7 @@ Flex Prime is a browser extension built to make the FAST University FlexStudent 
 ## 📝 Features
 
 ### 01 — Grand Total Marks Fix
-The marks page normally makes you click a "Calculate" button for every single course. Flex Prime eliminates this entirely — it automatically computes and fills in the Grand Total row for every course at once, including Total Marks, Obtained Marks, Class Average, Minimum, and Maximum. The Grand Total accordion also expands automatically so results are immediately visible.
+The marks page normally makes you click a "Calculate" button for every single course. MarksFlow eliminates this entirely — it automatically computes and fills in the Grand Total row for every course at once, including Total Marks, Obtained Marks, Class Average, Minimum, and Maximum. The Grand Total accordion also expands automatically so results are immediately visible.
 
 - Calculates totals for all courses simultaneously
 - Shows Total Marks, Obtained, Class Avg, Min & Max
@@ -33,7 +33,7 @@ Wondering how your grade choices will affect your GPA? The calculator injects in
 ---
 
 ### 03 — Attendance Tracker
-The default attendance page only shows a vague progress bar. Flex Prime keeps Flex's own bar visible and adds a clear summary badge on every course tab with the numbers you need. Lectures are counted by their **duration in hours**, so a 3-hour lab counts for more than a 1-hour lecture, and the percentage shown always matches the official one on the portal. A warning appears when attendance drops below the critical 80% threshold.
+The default attendance page only shows a vague progress bar. MarksFlow keeps Flex's own bar visible and adds a clear summary badge on every course tab with the numbers you need. Lectures are counted by their **duration in hours**, so a 3-hour lab counts for more than a 1-hour lecture, and the percentage shown always matches the official one on the portal. A warning appears when attendance drops below the critical 80% threshold.
 
 - Absent, present and total **hours** per course
 - The official Flex attendance percentage, always visible
@@ -43,7 +43,7 @@ The default attendance page only shows a vague progress bar. Flex Prime keeps Fl
 ---
 
 ### 04 — Marks Change Highlighter
-Tired of checking every course tab manually to see if new marks were uploaded? Flex Prime silently snapshots your marks on every visit. The next time anything changes, multiple layers of alerts fire simultaneously so you can't miss it.
+Tired of checking every course tab manually to see if new marks were uploaded? MarksFlow silently snapshots your marks on every visit. The next time anything changes, multiple layers of alerts fire simultaneously so you can't miss it.
 
 **Course-level alerts:**
 - Pulsing glow + "UPDATED" badge on the affected course tab
@@ -77,7 +77,7 @@ Generate a clean, print-ready academic transcript straight from the portal. The 
 ---
 
 ### 06 — Feedback Autofill
-Course feedback forms taking too long? Select your preferred response — Strongly Agree, Agree, Uncertain, Dissatisfied, Strongly Disagree, or Randomised — and Flex Prime fills in every question simultaneously. What used to take minutes now takes one click.
+Course feedback forms taking too long? Select your preferred response — Strongly Agree, Agree, Uncertain, Dissatisfied, Strongly Disagree, or Randomised — and MarksFlow fills in every question simultaneously. What used to take minutes now takes one click.
 
 - Six response options including a smart randomise mode
 - Fills every question on the form in one shot
@@ -86,19 +86,19 @@ Course feedback forms taking too long? Select your preferred response — Strong
 ---
 
 ### 07 — Theme Engine
-FlexStudent's default UI is dated and hard on the eyes during late-night sessions. Flex Prime rebuilds the entire portal with a polished design system using Plus Jakarta Sans and JetBrains Mono typefaces, smooth animations, and refined card layouts. Choose from three carefully crafted themes.
+FlexStudent's default UI is dated and hard on the eyes during late-night sessions. MarksFlow rebuilds the entire portal with a polished design system using Plus Jakarta Sans and JetBrains Mono typefaces, smooth animations, and refined card layouts. Choose from three carefully crafted themes.
 
 - **Midnight** — deep navy/slate dark theme for night sessions *(default)*
 - **Classic** — clean white/blue premium light theme
 - **Nordic** — authentic Nord Arctic colour palette
 - Theme persists across sessions and page navigations
-- Every screen, including Flex Prime's own panels, is checked for readable text contrast on all three themes
+- Every screen, including MarksFlow's own panels, is checked for readable text contrast on all three themes
 - Icons (Home, close button, arrows) render correctly in every theme
 
 ---
 
 ### 08 — Smart Keyboard Shortcuts
-Every core feature is reachable without touching the mouse. Press a shortcut from anywhere on the FlexStudent portal and Flex Prime navigates to the correct page automatically — without logging you out — then activates the feature once the page has loaded.
+Every core feature is reachable without touching the mouse. Press a shortcut from anywhere on the FlexStudent portal and MarksFlow navigates to the correct page automatically — without logging you out — then activates the feature once the page has loaded.
 
 | Shortcut | Feature |
 |---|---|
@@ -108,7 +108,7 @@ Every core feature is reachable without touching the mouse. Press a shortcut fro
 ---
 
 ### 09 — Older Semesters Dropdown
-Flex only lists your last few semesters in the Marks page dropdown, but it still keeps all your older marks. Flex Prime finds them and adds an **Older semesters** dropdown next to the normal one, so you can open the marks of any past semester. The main dropdown also now shows the semester you are really looking at, instead of always saying the latest one.
+Flex only lists your last few semesters in the Marks page dropdown, but it still keeps all your older marks. MarksFlow finds them and adds an **Older semesters** dropdown next to the normal one, so you can open the marks of any past semester. The main dropdown also now shows the semester you are really looking at, instead of always saying the latest one.
 
 - Finds every older semester automatically (the first scan takes a few seconds, then it is cached for a week)
 - Opens Flex's own marks page for that semester
@@ -135,7 +135,7 @@ A separate page that lists every semester you have, with each course's marks so 
 ---
 
 ### 11 — Alerts (Marks, Attendance, Fees)
-While your browser is open and you are logged in to Flex, Flex Prime checks in the background **every 12 hours** (and shortly after the browser starts) and shows a notification when:
+While your browser is open and you are logged in to Flex, MarksFlow checks in the background **every 12 hours** (and shortly after the browser starts) and shows a notification when:
 
 - **Marks:** new marks are added. Clicking the notification opens the Marks page with the changes highlighted.
 - **Attendance:** a course drops below 80%, using Flex's own percentage. It warns again only if the course drops further.
@@ -145,7 +145,7 @@ Each alert has its own switch in the extension popup. Alerts need the browser to
 
 <p align="center"><img src="screenshots/notifications.png" alt="Simulated preview of the marks, attendance and fee notifications" width="440" /></p>
 
-*A simulated preview. The text comes from Flex Prime's own notification code, using sample data; the exact look depends on your operating system.*
+*A simulated preview. The text comes from MarksFlow's own notification code, using sample data; the exact look depends on your operating system.*
 
 ---
 
@@ -168,7 +168,7 @@ The popup fits everything in one screen with no scrolling: the four tools, the t
 
 ## 🔒 Privacy
 
-Flex Prime runs entirely in your browser.
+MarksFlow runs entirely in your browser.
 
 - It only talks to **FlexStudent** (using your own login, exactly as when you browse) and to **GitHub** (to read the public version number for the update notifier).
 - Your marks, attendance, grades and fee details are never sent anywhere else. Cached data (older-semester list, summary totals, mark snapshots) stays in your browser's extension storage.
@@ -191,14 +191,14 @@ Flex Prime runs entirely in your browser.
 
 ## 🚀 Installation
 
-1. **Download the ZIP** — Open the [latest release](https://github.com/rauf17/flex-prime/releases/latest) and download `FlexPrime-x.y.zip` (it contains only the extension files). GitHub's green **Code → Download ZIP** button also works.
+1. **Download the ZIP** — Open the [latest release](https://github.com/mateen-arch/MarksFlow-extension/releases/latest) and download `MarksFlow-x.y.zip` (it contains only the extension files). GitHub's green **Code → Download ZIP** button also works.
 2. **Open Chrome Extensions** — Navigate to `chrome://extensions` in Google Chrome (or `edge://extensions` for Edge).
 3. **Enable Developer Mode** — Toggle on "Developer mode" in the top-right corner of the Extensions page.
-4. **Extract the ZIP** — Extract the FlexPrime `.zip` to any folder. You should see `manifest.json`, `background.js`, `content.js`, `snapshot.js`, `injected.js`, `marks-extras.js`, `transcript-extras.js`, `summary.html`, `summary.js`, `offscreen.html`, `offscreen.js`, `popup.html`, `popup.js`, `favicon.png` and `LICENSE`.
-5. **Load the Extension** — Click "Load unpacked" and select the extracted FlexPrime folder. The extension will appear in your list immediately.
-6. **Pin to Toolbar** — Click the puzzle-piece icon in Chrome's toolbar, find Flex Prime, and pin it for quick access.
+4. **Extract the ZIP** — Extract the MarksFlow `.zip` to any folder. You should see `manifest.json`, `background.js`, `content.js`, `snapshot.js`, `injected.js`, `marks-extras.js`, `transcript-extras.js`, `summary.html`, `summary.js`, `offscreen.html`, `offscreen.js`, `popup.html`, `popup.js`, `favicon.png` and `LICENSE`.
+5. **Load the Extension** — Click "Load unpacked" and select the extracted MarksFlow folder. The extension will appear in your list immediately.
+6. **Pin to Toolbar** — Click the puzzle-piece icon in Chrome's toolbar, find MarksFlow, and pin it for quick access.
 
-**Updating to a new version:** Extract the new ZIP over the old folder, then go to `chrome://extensions`, find Flex Prime, and click the reload icon on its card. No need to remove and re-add it. If Chrome mentions new permissions (notifications, alarms), accept them: they power the background alerts.
+**Updating to a new version:** Extract the new ZIP over the old folder, then go to `chrome://extensions`, find MarksFlow, and click the reload icon on its card. No need to remove and re-add it. If Chrome mentions new permissions (notifications, alarms), accept them: they power the background alerts.
 
 > **Firefox:** Go to `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on...", and select the `manifest.json` file inside the extracted folder. The background alerts need Chrome's offscreen API, so they are available in Chrome and Edge only.
 
@@ -222,7 +222,7 @@ There is nothing to build: load the folder as an unpacked extension (see Install
 |---|---|
 | `npm run check` | Syntax-checks every JavaScript file |
 | `npm test` | Runs the unit tests (alerts, fee reminders, notification text, CGPA planner maths, packaging) |
-| `npm run package` | Builds `dist/FlexPrime-<version>.zip` containing only the files users need |
+| `npm run package` | Builds `dist/MarksFlow-<version>.zip` containing only the files users need |
 
 GitHub Actions runs the checks on every push and pull request. Pushing a version tag such as `v2.6` builds the ZIP and attaches it to a GitHub Release.
 
@@ -243,4 +243,4 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-*Built with care by [Abdul Rauf](https://www.linkedin.com/in/abdul-rauf17/) — FAST-NUCES Islamabad*
+*Built with care by Abdul Mateen Baig — FAST-NUCES Islamabad*
